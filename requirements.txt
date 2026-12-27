@@ -1,0 +1,7 @@
+google-genai
+pandas
+openpyxl
+streamlit
+pydantic
+requests
+fpdf2
